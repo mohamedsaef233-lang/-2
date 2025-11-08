@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام شهداء الكرامة - الشونة</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/modern.css') }}">
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='assets/favicon.ico') }}">
+</head>
+<body class="login-page">
+    <div class="login-background"></div>
+    
+    <div class="container">
+        <div class="login-card">
+            <!-- Header -->
+            <div class="school-header">
+                <div class="school-logo">
+                    <div class="logo-icon">🏫</div>
+                    <h1>شهداء الكرامة</h1>
+                </div>
+                <div class="school-badge">الشونة</div>
+                <p class="subtitle">نظام إدارة البيانات المدرسية المتكامل</p>
+            </div>
+
+            <!-- Login Form -->
+            <form id="loginForm" class="login-form">
+                <div class="input-group">
+                    <div class="input-icon">👤</div>
+                    <input type="text" id="username" name="username" placeholder="اسم المستخدم" required>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-icon">🔒</div>
+                    <input type="password" id="password" name="password" placeholder="كلمة المرور" required>
+                </div>
+
+                <button type="submit" id="loginBtn" class="btn btn-primary">
+                    <span class="btn-icon">🚀</span>
+                    <span class="btn-text">دخول إلى النظام</span>
+                </button>
+            </form>
+
+            <!-- Status Message -->
+            <div id="message" class="message-container"></div>
+
+            <!-- Features -->
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🎓</div>
+                    <span>إدارة الطلاب</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">👨‍🏫</div>
+                    <span>إدارة المعلمين</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📊</div>
+                    <span>تقارير متقدمة</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔒</div>
+                    <span>أمان كامل</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <span>أداء سريع</span>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💾</div>
+                    <span>تصدير احترافي</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
